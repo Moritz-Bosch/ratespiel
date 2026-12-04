@@ -94,14 +94,6 @@ public class Zahlenraten {
             frame.setVisible(true);
         }
 
-        // static void NextRound() {
-        // tries++;
-        // Scanner scan = new Scanner(System.in);
-        // System.out.println("Bitte gebe eine Zahl ein:");
-        // int number = scan.nextInt();
-        // guess(number);
-        // }
-
         static void guess ( int number, JTextField textField, JLabel Fehlversuche, JButton button, JButton Restartbutton)
         {
             tries++;
