@@ -4,9 +4,9 @@ import java.awt.event.ActionListener;
 import java.util.concurrent.ThreadLocalRandom;
 
 public class Zahlenraten {
-    static int MyNumber = ThreadLocalRandom.current().nextInt(0, 100 + 1);
+    static int MyNumber = ThreadLocalRandom.current().nextInt(0, 1000 + 1);
     static int tries = 0;
-    static JLabel text = new JLabel("Bitte gebe eine Zahl von 0 - 100 ein");
+    static JLabel text = new JLabel("Bitte gebe eine Zahl von 0 - 1000 ein");
 
     static void main() {
         //NextRound();
@@ -65,7 +65,7 @@ public class Zahlenraten {
                 textField.setText("");
                 tries = 0;
                 setTries(Fehlversuche);
-                text.setText("Bitte gebe eine Zahl von 0 - 100 ein");
+                text.setText("Bitte gebe eine Zahl von 0 - 1000 ein");
             });
 
             button.addActionListener(NextButtonClick -> {
